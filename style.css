@@ -1,6 +1,7 @@
 header{
     display: flex;
     justify-content: space-between;
+    
 }
 nav{
     display: flex;
@@ -146,3 +147,4 @@ footer .img1{
     margin-left: 30px;
     
 }
+
